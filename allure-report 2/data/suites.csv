@@ -1,0 +1,7 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","3355","Post request","chromium","Thu Jun 19 08:20:25 PKT 2025","passed","Thu Jun 19 08:20:28 PKT 2025","","API/Api.spec.js","",""
+"","4141","Post request","webkit","Thu Jun 19 08:20:25 PKT 2025","passed","Thu Jun 19 08:20:29 PKT 2025","","API/Api.spec.js","",""
+"","177","API GET REQUEST","firefox","Thu Jun 19 08:20:25 PKT 2025","failed","Thu Jun 19 08:20:25 PKT 2025","","API/Api.spec.js","",""
+"","3636","Post request","firefox","Thu Jun 19 08:20:25 PKT 2025","passed","Thu Jun 19 08:20:28 PKT 2025","","API/Api.spec.js","",""
+"","171","API GET REQUEST","chromium","Thu Jun 19 08:20:25 PKT 2025","failed","Thu Jun 19 08:20:25 PKT 2025","","API/Api.spec.js","",""
+"","174","API GET REQUEST","webkit","Thu Jun 19 08:20:25 PKT 2025","failed","Thu Jun 19 08:20:25 PKT 2025","","API/Api.spec.js","",""
